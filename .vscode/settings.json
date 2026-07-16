@@ -1,0 +1,7 @@
+{
+    //"cmake.sourceDirectory": "D:/8. AUTOSAR/Projects/STM32_Blink/platform/CMakeLists.txt",
+    "C_Cpp.default.compilerPath": "C:/Program Files (x86)/GNU Arm Embedded Toolchain/10 2021.10/bin/arm-none-eabi-gcc.exe",
+    "C_Cpp.default.configurationProvider": "",
+    "C_Cpp.errorSquiggles": "disabled",
+    "cmake.sourceDirectory": "D:/8. AUTOSAR/Projects/Autosar_source/platform",
+}
